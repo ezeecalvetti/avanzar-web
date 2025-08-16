@@ -12,7 +12,7 @@ const Servicios = () => {
  
         <div className="bg-white rounded-2xl shadow-md p-6 text-center">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+            src=""
             alt="Diseño Web"
             className="w-20 h-20 mx-auto mb-4"
           />
@@ -25,7 +25,7 @@ const Servicios = () => {
 
         <div className="bg-white rounded-2xl shadow-md p-6 text-center">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png"
+            src=""
             alt="Marketing Digital"
             className="w-20 h-20 mx-auto mb-4"
           />
@@ -38,7 +38,7 @@ const Servicios = () => {
      
         <div className="bg-white rounded-2xl shadow-md p-6 text-center">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png"
+            src=""
             alt="Soporte Técnico"
             className="w-20 h-20 mx-auto mb-4"
           />
@@ -51,7 +51,7 @@ const Servicios = () => {
      
         <div className="bg-white rounded-2xl shadow-md p-6 text-center">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png"
+            src=""
             alt="Consultoría"
             className="w-20 h-20 mx-auto mb-4"
           />
@@ -64,7 +64,7 @@ const Servicios = () => {
       
         <div className="bg-white rounded-2xl shadow-md p-6 text-center">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/3135/3135789.png"
+            src=""
             alt="Redes Sociales"
             className="w-20 h-20 mx-auto mb-4"
           />
@@ -77,7 +77,7 @@ const Servicios = () => {
        
         <div className="bg-white rounded-2xl shadow-md p-6 text-center">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/2721/2721290.png"
+            src=""
             alt="SEO"
             className="w-20 h-20 mx-auto mb-4"
           />
