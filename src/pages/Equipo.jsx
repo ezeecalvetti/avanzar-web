@@ -11,26 +11,26 @@ const Equipo = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
           <div className="bg-white rounded-2xl shadow-lg p-6 text-center hover:scale-105 transform transition-transform duration-300">
             <img src="/img/system_16964078.png" alt="Juan Pérez" className="w-32 h-32 rounded-full mx-auto mb-4" />
-            <h3 className="text-xl font-semibold text-gray-800">Juan Pérez</h3>
-            <p className="text-gray-500">CEO</p>
+            <h3 className="text-xl font-semibold text-gray-800">Lorena Montenegro</h3>
+            <p className="text-gray-500">Directora del Estudio (CPN)</p>
           </div>
 
           <div className="bg-white rounded-2xl shadow-lg p-6 text-center hover:scale-105 transform transition-transform duration-300">
             <img src="/img/team2.jpg" alt="María López" className="w-32 h-32 rounded-full mx-auto mb-4" />
-            <h3 className="text-xl font-semibold text-gray-800">María López</h3>
-            <p className="text-gray-500">CTO</p>
+            <h3 className="text-xl font-semibold text-gray-800"> Rocio Mahafud</h3>
+            <p className="text-gray-500">Marketing Digital y Redes</p>
           </div>
 
           <div className="bg-white rounded-2xl shadow-lg p-6 text-center hover:scale-105 transform transition-transform duration-300">
             <img src="/img/team3.jpg" alt="Carlos García" className="w-32 h-32 rounded-full mx-auto mb-4" />
-            <h3 className="text-xl font-semibold text-gray-800">Carlos García</h3>
-            <p className="text-gray-500">Diseñador</p>
+            <h3 className="text-xl font-semibold text-gray-800">Carolina Moyano </h3>
+            <p className="text-gray-500">Diseñadora Gráfica</p>
           </div>
 
           <div className="bg-white rounded-2xl shadow-lg p-6 text-center hover:scale-105 transform transition-transform duration-300">
             <img src="/img/team4.jpg" alt="Ana Torres" className="w-32 h-32 rounded-full mx-auto mb-4" />
-            <h3 className="text-xl font-semibold text-gray-800">Ana Torres</h3>
-            <p className="text-gray-500">Desarrolladora</p>
+            <h3 className="text-xl font-semibold text-gray-800">Sergio Martín García </h3>
+            <p className="text-gray-500">Programador</p>
           </div>
         </div>
       </div>

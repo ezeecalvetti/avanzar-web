@@ -16,7 +16,7 @@ const Servicios = () => {
             alt="Diseño Web"
             className="w-20 h-20 mx-auto mb-4"
           />
-          <h2 className="text-xl font-semibold text-gray-700 mb-2">Diseño Web</h2>
+          <h2 className="text-xl font-semibold text-gray-700 mb-2">Servicios contables e impositivos</h2>
           <p className="text-gray-600">
             Creamos páginas web modernas, rápidas y adaptadas a tus necesidades.
           </p>
@@ -29,7 +29,7 @@ const Servicios = () => {
             alt="Marketing Digital"
             className="w-20 h-20 mx-auto mb-4"
           />
-          <h2 className="text-xl font-semibold text-gray-700 mb-2">Marketing Digital</h2>
+          <h2 className="text-xl font-semibold text-gray-700 mb-2">Asesoramiento administrativo</h2>
           <p className="text-gray-600">
             Estrategias efectivas para aumentar tu presencia online y atraer clientes.
           </p>
@@ -42,7 +42,7 @@ const Servicios = () => {
             alt="Soporte Técnico"
             className="w-20 h-20 mx-auto mb-4"
           />
-          <h2 className="text-xl font-semibold text-gray-700 mb-2">Soporte Técnico</h2>
+          <h2 className="text-xl font-semibold text-gray-700 mb-2">Diseño de páginas web y software</h2>
           <p className="text-gray-600">
             Brindamos asistencia rápida y confiable para que tu negocio nunca se detenga.
           </p>
@@ -55,7 +55,7 @@ const Servicios = () => {
             alt="Consultoría"
             className="w-20 h-20 mx-auto mb-4"
           />
-          <h2 className="text-xl font-semibold text-gray-700 mb-2">Consultoría</h2>
+          <h2 className="text-xl font-semibold text-gray-700 mb-2">Gestión de redes sociales</h2>
           <p className="text-gray-600">
             Te asesoramos para optimizar procesos y mejorar la productividad.
           </p>
@@ -81,7 +81,7 @@ const Servicios = () => {
             alt="SEO"
             className="w-20 h-20 mx-auto mb-4"
           />
-          <h2 className="text-xl font-semibold text-gray-700 mb-2">Optimización SEO</h2>
+          <h2 className="text-xl font-semibold text-gray-700 mb-2"> Desarrollo de software a medida</h2>
           <p className="text-gray-600">
             Posicionamos tu sitio en buscadores para atraer más clientes.
           </p>

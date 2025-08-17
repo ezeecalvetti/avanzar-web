@@ -3,9 +3,15 @@ import React from 'react';
 
 const Contacto = () => {
   return (
-    <div className="min-h-screen bg-gray-100 p-6 flex items-center">
+    <div className="min-h-screen bg-gray-100 p-6">
+      {/* Título centrado */}
+      <h1 className="text-3xl font-bold text-gray-800 mb-8 text-center">
+        ¡¡CONTACTANOS!!
+      </h1>
+
+      {/* Contenedor del formulario y el mapa */}
       <div className="w-full max-w-6xl mx-auto grid gap-6 lg:grid-cols-2">
-      
+        {/* Formulario */}
         <div className="bg-white rounded-2xl shadow-lg p-8">
           <h1 className="text-2xl font-bold text-gray-800 mb-6 text-center">
             Formulario de Contacto
@@ -72,7 +78,6 @@ const Contacto = () => {
               />
             </div>
 
-   
             <div className="flex items-center gap-2 border border-gray-300 rounded-lg p-3">
               <input type="checkbox" required className="h-4 w-4" />
               <span className="text-sm text-gray-600">No soy un robot</span>
@@ -86,6 +91,8 @@ const Contacto = () => {
             </button>
           </form>
         </div>
+
+        {/* Mapa */}
         <div className="bg-white rounded-2xl shadow-lg p-6">
           <h2 className="text-2xl font-bold text-gray-800 mb-4 text-center">
             Nuestra Ubicación
@@ -108,3 +115,4 @@ const Contacto = () => {
 };
 
 export default Contacto;
+                  
