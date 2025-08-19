@@ -6,8 +6,8 @@ const Contacto = () => {
     <div className="min-h-screen bg-white p-6">
   
       <h1 className="text-3xl font-bold text-black mb-8 text-center">
-        <span className="underline decoration-teal-800">CONTAC</span>
-  <span className="underline decoration-rose-600">TANOS</span>
+        <span className="underline decoration-teal-800">CONT</span>
+  <span className="underline decoration-rose-600">ACTO</span>
       </h1>
 
       <div className="w-full max-w-6xl mx-auto grid gap-6 lg:grid-cols-2">

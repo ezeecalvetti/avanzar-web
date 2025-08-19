@@ -18,15 +18,18 @@ const Navbar = () => {
 
 
             <div className="hidden md:flex ml-20 space-x-6">
-              <a href="#equipo" className="flex items-center text-white hover:text-blue-500">
+              <a href="#inicio" className="flex items-center text-white hover:text-white">
+                Inicio
+              </a>
+              <a href="#equipo" className="flex items-center text-white hover:text-white">
                 Equipo
               </a>
 
-              <a href="#servicios" className="flex items-center text-white hover:text-blue-500">
+              <a href="#servicios" className="flex items-center text-white hover:text-white">
                 Servicios
               </a>
 
-              <a href="#comentarios" className="flex items-center text-white hover:text-blue-500">
+              <a href="#comentarios" className="flex items-center text-white hover:text-white">
                 Comentarios
               </a>
 
