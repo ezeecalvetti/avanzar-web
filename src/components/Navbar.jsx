@@ -2,29 +2,35 @@ import React from 'react';
 
 const Navbar = () => {
   return (
-    <nav className="bg-white shadow-md fixed top-0 left-0 w-full z-50">
+    <nav className="bg-black shadow-md fixed top-0 left-0 w-full z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
 
 
           <div className="flex items-center">
-            <a href="#inicio" className="text-xl font-bold text-gray-800">MiLogo</a>
+            <a href="#inicio" className="flex items-center">
+  <img 
+    src="/img/ChatGPT Image 18 ago 2025, 08_16_01 p.m..png" 
+    alt="Logo" 
+    className="h-16 w-28 mr-2" 
+  />
+</a>
 
 
             <div className="hidden md:flex ml-20 space-x-6">
-              <a href="#equipo" className="flex items-center text-gray-600 hover:text-blue-500">
+              <a href="#equipo" className="flex items-center text-white hover:text-blue-500">
                 <img src="\img\group_727373.png" alt="" className="h-6 w-6 mr-1" />Equipo
               </a>
 
-              <a href="#servicios" className="flex items-center text-gray-600 hover:text-blue-500">
+              <a href="#servicios" className="flex items-center text-white hover:text-blue-500">
                 <img src="\img\system_16964078.png" alt="" className="h-6 w-6 mr-1" />Servicios
               </a>
 
-              <a href="#comentarios" className="flex items-center text-gray-600 hover:text-blue-500">
+              <a href="#comentarios" className="flex items-center text-white hover:text-blue-500">
                 <img src="\img\boys_1706005.png" alt="" className="h-6 w-6 mr-1" />Comentarios
               </a>
 
-              <a href="#contacto" className="flex items-center text-gray-600 hover:text-blue-500">
+              <a href="#contacto" className="flex items-center text-white hover:text-white">
                 <img src="\img\contact-book_12305253.png" alt="" className="h-6 w-6 mr-1" />Contacto
               </a>
             </div>

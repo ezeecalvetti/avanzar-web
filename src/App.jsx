@@ -5,36 +5,38 @@ import Comentarios from './pages/Comentarios';
 import Contacto from './pages/Contacto';
 import Equipo from './pages/Equipo';
 import Servicios from './pages/Servicios';
+import Footer from './components/Footer';
 function App() {
   return (
     <div>
       <Navbar />
 
-   
+
       <section id="inicio">
-       <Inicio/>
-        
+        <Inicio />
+
       </section>
 
-    
+
       <section id="equipo">
-        <Equipo/>
+        <Equipo />
       </section>
 
-     
+
       <section id="servicios" >
-    <Servicios/>
+        <Servicios />
       </section>
 
-      
+
       <section id="comentarios" >
         <Comentarios />
       </section>
 
-      
+
       <section id="contacto">
-  <Contacto/>
-</section>
+        <Contacto />
+      </section>
+      <Footer />
     </div>
   );
 }
