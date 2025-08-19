@@ -85,7 +85,7 @@ const Contacto = () => {
 
             <button
               type="submit"
-              className="w-full bg-blue-600 text-white font-medium py-2 rounded-lg hover:bg-blue-700 transition"
+              className="w-full bg-teal-800 text-white font-medium py-2 rounded-lg  transition"
             >
               Enviar
             </button>
