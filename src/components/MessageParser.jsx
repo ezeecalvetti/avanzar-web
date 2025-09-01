@@ -9,10 +9,11 @@ const MessageParser = ({ children, actions }) => {
     } else if (lowerMsg.includes('dog')) {
       actions.handleDog();
     } else if (
-      lowerMsg.includes('cuota') ||
-      lowerMsg.includes('precio') ||
+      lowerMsg.includes('pago') ||
+      lowerMsg.includes('transferencia') ||
       lowerMsg.includes('vale') ||
-      lowerMsg.includes('cuánto')
+      lowerMsg.includes('cuánto')||
+       lowerMsg.includes('tarjeta')
     ) {
       actions.handleCuota();
     } else if (

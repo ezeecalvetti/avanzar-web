@@ -1,15 +1,13 @@
 import React from 'react';
 import { createChatBotMessage } from 'react-chatbot-kit';
-import DogPicture from './DogPicture';
-import ListaServicios from './ListaServicios'; 
 import chatbot from '/img/ChatGPT Image 26 ago 2025, 12_19_48 p.m..png';
 
 const config = {
   initialMessages: [
-    createChatBotMessage("¡Hola! ¿En qué puedo ayudarte?", {})
+    createChatBotMessage("¡Hola! ¿En qué puedo ayudarte?")
   ],
-  
-  botName: 'ChatBot ',
+
+  botName: 'ChatBot',
 
   customComponents: {
     header: () => (
@@ -48,17 +46,6 @@ const config = {
       />
     ),
   },
-
-  widgets: [
-    {
-      widgetName: 'dogPicture',
-      widgetFunc: (props) => <DogPicture {...props} />,
-    },
-    {
-      widgetName: 'listaServicios', 
-      widgetFunc: (props) => <ListaServicios {...props} />,
-    },
-  ],
 
   customStyles: {
     botMessageBox: {
