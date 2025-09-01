@@ -10,9 +10,9 @@ const Navbar = () => {
           <div className="flex items-center">
             <a href="#inicio" className="flex items-center">
               <img
-                src="/img/ChatGPT Image 18 ago 2025, 08_16_01 p.m..png"
+                src="\img\Diseno_sin_titulo_28-fotor-20250822162630.png"
                 alt="Logo"
-                className="h-16 w-28 mr-2"
+                className="h-20 w-38 mr-2 -mt-1"
               />
             </a>
 
@@ -29,8 +29,8 @@ const Navbar = () => {
                 Servicios
               </a>
 
-              <a href="#comentarios" className="flex items-center text-white hover:text-white">
-                Comentarios
+              <a href="#sponsors" className="flex items-center text-white hover:text-white">
+                Sponsors
               </a>
 
               <a href="#contacto" className="flex items-center text-white hover:text-white">
@@ -60,7 +60,7 @@ const Navbar = () => {
               <a href="#equipo" className="text-white flex items-center  py-2 border-b border-rose-600"> Equipo</a>
               <a href="#servicios" className="text-white flex items-center  py-2 border-b border-rose-600">Servicios</a>
               <a href="#comentarios" className="text-white flex items-center   py-2 border-b border-rose-600">Comentarios</a>
-              <a href="#contacto" className="text-white flex items-center   py-2">Contacto</a>
+              <a href="#contacto" className="text-white flex items-center  py-2">Contacto</a>
             </div>
           </div>
 

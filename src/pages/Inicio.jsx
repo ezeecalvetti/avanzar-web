@@ -6,7 +6,7 @@ const Inicio = () => {
    <img
   src="\img\Fondo Zoom Coorporativo color rojo y blanco.png"
   alt="Descripción de la imagen"
-  className="w-full h-auto object-cover mt-10"
+  className="w-full h-auto object-contain mt-10"
   loading="lazy"
 />
 

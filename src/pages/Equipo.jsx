@@ -16,7 +16,7 @@ const Equipo = () => {
                 <div className="bg-gradient-to-r from-rose-600 to-teal-800 rounded-2xl p-[6px] hover:scale-105 transform transition-transform duration-300">
   <div className="bg-white rounded-2xl shadow-lg p-6 text-center">
     <img 
-      src="\img\470468776_1286257242801765_6516840994658391837_n.jpg" 
+      src="\img\Lore.webp" 
       alt="María López" 
       className="w-32 h-32 rounded-full mx-auto mb-4" 
     />
@@ -28,7 +28,7 @@ const Equipo = () => {
                        <div className="bg-gradient-to-r from-rose-600 to-teal-800 rounded-2xl p-[6px] hover:scale-105 transform transition-transform duration-300">
   <div className="bg-white rounded-2xl shadow-lg p-6 text-center">
     <img 
-      src="\img\481896704_3889236641332691_7977624832555268191_n.jpg" 
+      src="\img\Ro.webp" 
       alt="María López" 
       className="w-32 h-32 rounded-full mx-auto mb-4" 
     />
@@ -40,11 +40,11 @@ const Equipo = () => {
                          <div className="bg-gradient-to-r from-rose-600 to-teal-800 rounded-2xl p-[6px] hover:scale-105 transform transition-transform duration-300">
   <div className="bg-white rounded-2xl shadow-lg p-6 text-center">
     <img 
-      src="\img\529605355_18359950186158610_8031872204424990779_n.jpg" 
+      src="\img\Conti.webp" 
       alt="María López" 
       className="w-32 h-32 rounded-full mx-auto mb-4" 
     />
-    <h3 className="text-xl font-semibold text-gray-800">Carolina Moyano</h3>
+    <h3 className="text-xl font-semibold text-gray-800">Cosntanza Mansilla</h3>
     <p className="text-gray-500">Diseñadora Gráfica</p>
   </div>
 </div>
@@ -52,7 +52,7 @@ const Equipo = () => {
                        <div className="bg-gradient-to-r from-rose-600 to-teal-800 rounded-2xl p-[6px] hover:scale-105 transform transition-transform duration-300">
   <div className="bg-white rounded-2xl shadow-lg p-6 text-center">
     <img 
-      src="\img\502334208_18299125972218659_8401061700919424408_n.jpg" 
+      src="\img\Sergio.webp" 
       alt="María López" 
       className="w-32 h-32 rounded-full mx-auto mb-4" 
     />
